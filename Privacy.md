@@ -7,7 +7,7 @@ In addition, ADN associates all contributions with an IP address in a hashed + s
 The system can identify and disable all your contributions, but no one can easily get the IP address from the salted hash and identify you (and probably no one will ever need to).
 
 ## Privacy Policy
-The following information applies to ADN ([adwhore.net](https://adwhore.net)), a browser extension developed by Olga Yakovleva. It's source code is published at https://github.com/qrlk/adwhore.net.
+The following information applies to ADN ([adwhore.net](https://adwhore.net)), a browser extension developed by Fyodor Kurlyuk. It's source code is published at https://github.com/qrlk/adwhore.net.
 
 If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
 
