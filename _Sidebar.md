@@ -9,7 +9,7 @@
 * **[[Русский|Home-(Russian)]]**
   * [[О проекте|About-(Russian)]]
   * [[Установка|Installing-(Russian)]]
-    * [[Яндекс Браузер|Opera-(Russian)]]
+    * [[Yandex.Browser|Opera-(Russian)]]
     * [[Firefox|Firefox-(Russian)]]
     * [[Chrome|Chromium-(Russian)]]
     * [[Opera|Opera-(Russian)]]
