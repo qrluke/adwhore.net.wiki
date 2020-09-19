@@ -1,13 +1,13 @@
-* English
-  * [[About|Home]]
+* **[[English|Home]]**
+  * [[About|About]]
   * [[Installing|Installing]]
     * [[Firefox|Firefox]]
     * [[Chrome|Chromium]]
     * [[Opera|Opera]]
     * [[Edge|Edge]]
   * [[Privacy]]
-* Русский
-  * [[О проекте|Home-(Russian)]]
+* **[[Русский|Home-(Russian)]]**
+  * [[О проекте|About-(Russian)]]
   * [[Установка|Installing-(Russian)]]
     * [[Яндекс Браузер|Opera-(Russian)]]
     * [[Firefox|Firefox-(Russian)]]
