@@ -1,6 +1,6 @@
 * English
-  * [[Home]]
+  * [[About|Home]]
   * [[Privacy]]
 * Русский
-  * [[О проекте|About-(Russian)]]
+  * [[О проекте|Home-(Russian)]]
   * [[Privacy|Privacy-(Russian)]]
