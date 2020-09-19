@@ -8,7 +8,7 @@
   * [[Privacy]]
 * Русский
   * [[О проекте|Home-(Russian)]]
-  * Установка
+  * [[Установка|Installing-(Russian)]]
     * [[Яндекс Браузер|Opera-(Russian)]]
     * [[Firefox|Firefox-(Russian)]]
     * [[Chrome|Chromium-(Russian)]]
