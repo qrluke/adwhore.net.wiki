@@ -4,7 +4,7 @@ The ADN server stores all your contributions (such as new segment, segment skip,
 
 In addition, ADN associates all contributions with an IP address in a hashed + salted state. IP addresses are also associated with a country and area code to count country's stats.
   
-The system can identify and disable all your contributions, but no one can easily get the IP address from the salted hash and identify you.
+The system can identify and disable all your contributions, but no one can easily get the IP address from the salted hash and identify you (and probably no one will ever need to).
 
 ## Privacy Policy
 The following information applies to ADN ([adwhore.net](https://adwhore.net)), a browser extension developed by Olga Yakovleva. It's source code is published at https://github.com/qrlk/adwhore.net.
