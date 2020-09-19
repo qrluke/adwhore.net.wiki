@@ -3,4 +3,4 @@
   * [[Privacy]]
 * Русский
   * [[О проекте|Home-(Russian)]]
-  * [[Privacy|Privacy-(Russian)]]
+  * [[Конфиденциальность|Privacy-(Russian)]]
