@@ -1,5 +1,5 @@
 Welcome to the **adwhore.net** wiki!  
-<sub><sup>Вики проекта [[доступна на русском|Home-(Russian)]].</sup></sub>
+<sub><sup>Вики проекта [[доступна на русском|Home-(Russian)]]</sup></sub>
 
 It contains multiple pages covering all aspects of the ADN project.  
 Please use the sidebar on the right to choose a topic that interests you.
