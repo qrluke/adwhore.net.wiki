@@ -1,5 +1,5 @@
 ## установка
-**ADWHORE.NET** - это программа, которая устанавливается как [[расширение браузера|Glossary-(Russian)#что-такое-расширение-браузера]].  
+**ADWHORE.NET** - это программа, которая устанавливается как **[[расширение браузера|Glossary-(Russian)#что-такое-расширение-браузера]]**.  
 
 Расширение **ADWHORE.NET** размещено в **[Chrome Web Store](https://chrome.google.com/webstore/detail/adwhorenet/emfkjghgdkajicmnicojahgojkemagcm)** и **[Firefox Add-ons](https://addons.mozilla.org/ru/firefox/addon/adwhore-net/)**.  
 Расширение будет автообновляться после того, как модераторы магазина проверят изменения.
@@ -38,7 +38,7 @@ Opera основан на Chromium, но продвигает свой собс�
 * **Должна открыться страница менеджера расширений, где вам нужно подтвердить установку расширения:**  
   * ![Нажмите кнопку "Установить"](https://i.imgur.com/VUPnDkR.png)  
 
-P.S. Если у вас возникли проблемы, попробуйте установить [[это расширение|https://addons.opera.com/ru/extensions/details/install-chrome-extensions/]], а потом [ADWHORE.NET](https://chrome.google.com/webstore/detail/adwhorenet-for-youtube/emfkjghgdkajicmnicojahgojkemagcm).
+P.S. Если у вас возникли проблемы, попробуйте установить **[[это расширение|https://addons.opera.com/ru/extensions/details/install-chrome-extensions/]]**, а потом **[ADWHORE.NET](https://chrome.google.com/webstore/detail/adwhorenet-for-youtube/emfkjghgdkajicmnicojahgojkemagcm)**.
 
 ## Edge Chromium
 Старый браузер Microsoft Edge не поддерживает расширение.  
