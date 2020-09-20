@@ -1,5 +1,5 @@
 ## установка
-**ADWHORE.NET** - это программа, которая устанавливается как [[расширение браузера|Glossary-(Russian)]].  
+**ADWHORE.NET** - это программа, которая устанавливается как [[расширение браузера|Glossary-(Russian)#что-такое-расширение-браузера]].  
 
 Расширение **ADWHORE.NET** размещено в **[Chrome Web Store](https://chrome.google.com/webstore/detail/adwhorenet/emfkjghgdkajicmnicojahgojkemagcm)** и **[Firefox Add-ons](https://addons.mozilla.org/ru/firefox/addon/adwhore-net/)**.  
 Расширение будет автообновляться после того, как модераторы магазина проверят изменения.
