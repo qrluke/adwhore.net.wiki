@@ -20,5 +20,6 @@
     * [[Opera|Installing-(Russian)#opera]]
     * [[Edge|Installing-(Russian)#edge-chromium]]
     * [[Ручная установка|Installing-(Russian)#установка-распакованного-расширения]]
+  * [[FAQ|FAQ-(Russian)]]
   * [[Конфиденциальность|Privacy-(Russian)]]
   * [[Глоссарий|Glossary-(Russian)]]
