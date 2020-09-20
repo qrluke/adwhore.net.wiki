@@ -27,7 +27,7 @@
       * [[Выбор категории|Contributing-(Russian)]]
       * [[Чекбоксы|Contributing-(Russian)]]
       * [[Комментарий|Contributing-(Russian)]]
-    * [[Зачем нужны лайки?|Contributing-(Russian)]]
+    * [[Зачем отметить правильный сегмент?|Contributing-(Russian)]]
     * [[Как сообщить о неправильном сегменте?|Contributing-(Russian)]]
       * [[Удаление|Contributing-(Russian)]]
       * [[Замена|Contributing-(Russian)]]
