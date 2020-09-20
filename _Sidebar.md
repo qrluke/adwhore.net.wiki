@@ -8,6 +8,7 @@
   * [[Privacy]]
 * **[[Русский|Home-(Russian)]]**
   * [[О проекте|About-(Russian)]]
+    * [[Цели проекта|About-(Russian)#Цели-проекта]]
   * [[Установка|Installing-(Russian)]]
     * [[Yandex.Browser|Opera-(Russian)]]
     * [[Firefox|Firefox-(Russian)]]
