@@ -13,7 +13,7 @@
     * [[Как помочь?|About-(Russian)#как-я-могу-помочь]]
     * [[Как работает?|About-(Russian)#как-работает-блокировка-рекламы]]
     * [[Стандартные настройки|About-(Russian)#каковы-стандартные-настройки]]
-  * [[Установка|Installing-(Russian)]]
+  * [[Установка|Installing-(Russian)#установка]]
     * [[Yandex.Browser|Installing-(Russian)#yandexbrowser]]
     * [[Firefox|Installing-(Russian)#firefox]]
     * [[Chrome|Installing-(Russian)#google-chrome-chromium]]
