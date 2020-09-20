@@ -18,5 +18,6 @@
     * [[Chrome|Installing-(Russian)#google-chrome-chromium]]
     * [[Opera|Installing-(Russian)#opera]]
     * [[Edge|Installing-(Russian)#edge-chromium]]
+    * [[Ручная установка|Installing-(Russian)#установка-распакованного-расширения]]
   * [[Конфиденциальность|Privacy-(Russian)]]
   * [[Глоссарий|Glossary-(Russian)]]
