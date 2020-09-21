@@ -86,7 +86,7 @@
   * Активируйте, если блогер в первые 10-15 секунд интеграции не сообщил о том, что это реклама.
     * Этот чекбокс обозначает клоунаду, когда блогер пытается незаметно вам пропихнуть сообщение рекламодателя.
   * Пример правильного уведомления: "это видео вышло при поддержке ...", подпись на монтаже и тп.
-  * Примеры когда **НАДО** ставить: [1](https://www.youtube.com/watch?v=lvJTg8HNHO0&t=22), [2](https://www.youtube.com/watch?v=WDyQyXa-e_k&t=-3), [2](https://youtu.be/AYUtWnlsEUE?t=105).
+  * Примеры когда **НАДО** ставить: [1](https://www.youtube.com/watch?v=lvJTg8HNHO0&t=22), [2](https://www.youtube.com/watch?v=WDyQyXa-e_k&t=-3), [3](https://youtu.be/AYUtWnlsEUE?t=105).
   * Примеры когда **НЕ НАДО** ставить: [1](https://www.youtube.com/watch?v=fhRMN9I5XPw&t=172), [2](https://www.youtube.com/watch?v=4PH2h0sQGiw&t=73).
   * Сильно влияет на [[уровень приемлемости сегмента|Glossary-(Russian)#что-такое-уровень-приемлемости]].  
 * **Чекбокс "лицемер"**.
