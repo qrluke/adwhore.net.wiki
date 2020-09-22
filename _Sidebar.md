@@ -21,6 +21,7 @@
     * [[Opera|Installing-(Russian)#opera]]
     * [[Edge|Installing-(Russian)#edge-chromium]]
     * [[Ручная установка|Installing-(Russian)#установка-распакованного-расширения]]
+  * [[Как это работает?|How-it-works-(Russian)]]
   * [[Ваш вклад|Contributing-(Russian)]]
     * [[Как я могу помочь?|Contributing-(Russian)#как-я-могу-помочь]]
     * [[Как сообщить о рекламе?|Contributing-(Russian)#как-сообщить-о-рекламной-интеграции]]
