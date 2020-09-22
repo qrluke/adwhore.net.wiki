@@ -1,6 +1,6 @@
 * **[[English|Home]]**
   * [[About|About#что-это]]
-    * [[Project's name|About#что-означает-название-проекта]]
+    * [[Project naming|About#что-означает-название-проекта]]
     * [[Why?|About#настоящая-цель-проекта]]
     * [[Project goals|About#Цели-проекта]]
     * [[How can I help?|Contributing]]
@@ -31,7 +31,7 @@
     * [[Whitelisting for money|FAQ#почему-обвинения-в-планах-показывать-пользователям-сегменты-за-деньги-беспочвенны]]
     * [[Where is the server source?|FAQ#почему-нет-репозитория-с-исходным-кодом-сервера]]
     * [[Where is the database?|FAQ#почему-adn-не-держит-в-открытом-доступе-свою-базу-данных]]
-    * [[А что если смэрть?|FAQ#что-случится-с-проектом-если-его-автор-умрет]]
+    * [[What if you die?|FAQ#что-случится-с-проектом-если-его-автор-умрет]]
     * [[Differences from SponsorBlock|FAQ#отличия-от-sponsorblock]]
   * [[Donate|Donate]]
   * [[Privacy|Privacy]]
