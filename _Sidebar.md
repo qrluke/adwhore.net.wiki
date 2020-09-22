@@ -10,7 +10,7 @@
     * [[Chrome|Installing#google-chrome-chromium]]
     * [[Opera|Installing#opera]]
     * [[Edge|Installing#edge-chromium]]
-    * [[Ручная установка|Installing#установка-распакованного-расширения]]
+    * [[Manual install|Installing#установка-распакованного-расширения]]
   * [[How does it work?|How-it-works]]
   * [[Contributing|Contributing]]
     * [[How can I help?|Contributing#как-я-могу-помочь]]
