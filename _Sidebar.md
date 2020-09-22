@@ -12,7 +12,7 @@
     * [[Зачем всё это?|About-(Russian)#настоящая-цель-проекта]]
     * [[Цели проекта|About-(Russian)#Цели-проекта]]
     * [[Как помочь?|Contributing-(Russian)]]
-    * [[Как работает?|How-it-works-(Russian)]
+    * [[Как работает?|How-it-works-(Russian)]]
   * [[Установка|Installing-(Russian)#установка]]
     * [[Yandex.Browser|Installing-(Russian)#yandexbrowser]]
     * [[Firefox|Installing-(Russian)#firefox]]
