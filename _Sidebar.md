@@ -33,7 +33,6 @@
     * [[Where is the database?|FAQ#почему-adn-не-держит-в-открытом-доступе-свою-базу-данных]]
     * [[What if you die?|FAQ#что-случится-с-проектом-если-его-автор-умрет]]
     * [[Differences from SponsorBlock|FAQ#отличия-от-sponsorblock]]
-  * [[Donate|Donate]]
   * [[Privacy|Privacy]]
   * [[Glossary|Glossary]]
 * **[[Русский|Home-(Russian)]]**
@@ -72,6 +71,5 @@
     * [[Где база данных?|FAQ-(Russian)#почему-adn-не-держит-в-открытом-доступе-свою-базу-данных]]
     * [[А что если смэрть?|FAQ-(Russian)#что-случится-с-проектом-если-его-автор-умрет]]
     * [[Отличия от SponsorBlock|FAQ-(Russian)#отличия-от-sponsorblock]]
-  * [[Донат|Donate-(Russian)]]
   * [[Конфиденциальность|Privacy-(Russian)]]
   * [[Глоссарий|Glossary-(Russian)]]
